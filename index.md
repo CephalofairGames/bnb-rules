@@ -10,7 +10,7 @@ This light weight rules resource for *Gloomhaven: Buttons & Bugs* is intended to
 
 Version: v2026.07.31
 
-Last updated 07/31/2026
+Last updated 12/13/2026
 
 For more resources, visit [cephalofair.com/bnb](https://cephalofair.com/bnb)
 
@@ -676,13 +676,13 @@ A condition effect can also be added to other abilities as an added effect, caus
 
 #### <span class="pubcrawler">Bless & Curse</span>
 
-Bless and Curse are conditions that function differently than others. The player character and any of their allies are considered to have one collective pool of bless and curse tokens, such that when either the character or an ally is blessed or cursed, one corresponding token is added to the pool, up to a maximum of 10. All monsters share one collective pool as well. A pool cannot contain both bless and curse tokens. If a curse token should be added to a pool that contains bless tokens, remove a bless token instead. Similarly, gaining a bless token would remove a curse token instead.
+Bless and Curse are conditions that function differently than others. The player character and any of their allies are considered to have one collective pool of bless and curse tokens, such that when either the character or an ally is blessed or cursed, one corresponding token is added to the pool, up to a maximum of 10. All monsters share one collective pool as well. A pool cannot contain both bless and curse tokens. If a curse token should be added to a pool that contains bless tokens, remove a bless token instead. Similarly, gaining a bless token would remove a curse token instead. Curses in your pool are still considered negative conditions,and can be removed as such with appropriate items or abilities.
 
 <img src="assets/icons/condition_bless.png" class="inline-condition"/> **Bless:** Whenever a figure with bless tokens in their pool performs an attack, they also roll the bless/curse die. If the result of that die is equal to or less than the number of bless tokens the figure has in their pool, the value of the attack is doubled after all other attack modifications, then one bless token is removed..
 
 <img src="assets/icons/condition_curse.png" class="inline-condition"/> **Curse:** Whenever a figure with curse tokens in their pool performs an attack, they also roll the bless/curse die. If the result of that die is equal to or less than the number of curse tokens the figure has in their pool, the value of the attack is set to zero after all other attack modifications, then one curse token is removed.
 
-In the case of advantage/disadvantage, the bless/curse die is rolled twice as well, and the best/worst result is evaluated. 
+In the case of advantage/disadvantage, the bless/curse die is rolled twice as well, and the best/worst result is evaluated. Re-rolls are independent - you choose the best or worst of each, not as a single roll pair.
 
 ---
 
